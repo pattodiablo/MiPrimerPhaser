@@ -10,10 +10,6 @@ Se necesita conexión a Internet para cargar Phaser desde jsDelivr. Las imágene
 
 ## Publicar con GitHub Pages
 
-1. Sube el contenido de este proyecto a un repositorio de GitHub.
-2. En el repositorio, abre **Settings → Pages**.
-3. En **Build and deployment**, elige **Deploy from a branch**.
-4. Selecciona la rama `main` y la carpeta `/(root)`; guarda.
-5. Espera a que termine el despliegue. GitHub mostrará la URL del sitio en esa misma sección.
+El flujo de GitHub Actions en `.github/workflows/pages.yml` publica el sitio automáticamente cada vez que se actualiza la rama `main`.
 
-La página de inicio está en la raíz (`index.html`), por lo que Pages debe publicar desde `/(root)`.
+En GitHub, abre **Settings → Pages** y elige **GitHub Actions** como fuente de despliegue. Después, consulta la URL del sitio y el estado de la publicación en esa sección y en la pestaña **Actions**.
