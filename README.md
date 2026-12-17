@@ -10,6 +10,6 @@ Se necesita conexión a Internet para cargar Phaser desde jsDelivr. Las imágene
 
 ## Publicar con GitHub Pages
 
-El flujo de GitHub Actions en `.github/workflows/pages.yml` publica el sitio automáticamente cada vez que se actualiza la rama `main`.
+El flujo de GitHub Actions en `.github/workflows/pages.yml` publica el sitio automáticamente cada vez que se actualiza la rama `main`. El sitio publicado estará en <https://pattodiablo.github.io/MiPrimerPhaser/>.
 
-En GitHub, abre **Settings → Pages** y elige **GitHub Actions** como fuente de despliegue. Después, consulta la URL del sitio y el estado de la publicación en esa sección y en la pestaña **Actions**.
+En GitHub, abre **Settings → Pages** y elige **GitHub Actions** como fuente de despliegue. La publicación puede tardar unos minutos; revisa su estado en la pestaña **Actions**.
