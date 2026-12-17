@@ -1,0 +1,8 @@
+# Dependencias y salidas generadas
+node_modules/
+dist/
+
+# Archivos locales del editor y del sistema
+.vscode/
+.DS_Store
+Thumbs.db
